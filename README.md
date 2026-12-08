@@ -135,6 +135,8 @@ The [Rapid Risk Analysis (RRA) methodology](https://infosec.mozilla.org/guidelin
 
 ### Risk Management Tools & Packages
 
+- [Security Questionnaire Templates (SIG Lite, CAIQ v4, VSAQ) & TrustPacket CLI](https://github.com/norynta/security-questionnaire-templates) — MIT-licensed SIG Lite, CSA CAIQ v4, and VSAQ starter CSV templates + `SECURITY.md` knowledge base with optional self-serve AI auto-fill and NDA-gated Trust Center.
+
 * [*Comply*](https://github.com/strongdm/comply)
   * Comply is a SOC2-focused compliance automation tool.  
     * Policy Generator: markdown-powered document pipeline for publishing auditor-friendly policy documents
